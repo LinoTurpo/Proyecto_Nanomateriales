@@ -181,7 +181,8 @@ Estudiantes de Ingeniería Física, Universidad Nacional de Ingeniería (UNI).
 <table>
   <tr>
     <td align="center">
-      <img src="imagenes/lino%20mario%20turpo%20chipana.jpeg" width="120" height="120" alt="Lino Mario Turpo Chipana"/><br />
+      <img src="<img width="864" height="1536" alt="lino mario turpo chipana" src="https://github.com/user-attachments/assets/9dd09373-31a1-46cf-9eb0-9180532ba673" />
+" width="120" height="120" alt="Lino Mario Turpo Chipana"/><br />
       <b>Lino Mario Turpo Chipana</b><br />
       <sub>Gestor del proyecto y documentación</sub>
     </td>
