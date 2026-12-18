@@ -181,12 +181,12 @@ Estudiantes de Ingeniería Física, Universidad Nacional de Ingeniería (UNI).
 <table>
   <tr>
     <td align="center">
-      <img src="imagenes/lino_mario_turpo_chipana.jpeg" width="120" height="120" alt="Lino Mario Turpo Chipana"/><br />
+      <img src="imagenes/linomario.jpeg" width="120" height="120" alt="Lino Mario Turpo Chipana"/><br />
       <b>Lino Mario Turpo Chipana</b><br />
       <sub>Gestor del proyecto y documentación</sub>
     </td>
     <td align="center">
-      <img src="imagenes/ponce_de_leon.jpeg" width="120" height="120" alt="Fabio Ponce de León Cabezas"/><br />
+      <img src="imagenes/poncedeleon.jpeg" width="120" height="120" alt="Fabio Ponce de León Cabezas"/><br />
       <b>Fabio Ponce de León Cabezas</b><br />
       <sub>Hardware y mecánica</sub>
     </td>
